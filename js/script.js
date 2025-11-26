@@ -1,25 +1,30 @@
 // 1. CÁLCULO DE COMISSÃO
 function calcularComissao(valor) {
-    if (valor < 100) return 0;
-    if (valor < 500) return valor * 0.01;
-    return valor * 0.05;
+  if (valor < 100) return 0;
+  if (valor < 500) return valor * 0.01;
+  return valor * 0.05;
 }
 
 function executarComissao() {
-    const vendas = window.dadosVendas.vendas;
-    const totais = {};
+  const vendas = window.dadosVendas.vendas;
+  const totais = {};
 
-    vendas.forEach(venda => {
-        const comissao = calcularComissao(venda.valor);
+  vendas.forEach(venda => {
+    const comissao = calcularComissao(venda.valor);
 
-        if (!totais[venda.vendedor]) {
-            totais[venda.vendedor] = 0;
-        }
+    if (!totais[venda.vendedor]) {
+      totais[venda.vendedor] = 0;
+    }
 
-        totais[venda.vendedor] += comissao;
-    });
+    totais[venda.vendedor] += comissao;
+  });
 
-    document.getElementById("resultadoComissao").textContent = JSON.stringify(totais, null, 4);
+  // Arredondar valores
+  Object.keys(totais).forEach(vendedor => {
+    totais[vendedor] = Number(totais[vendedor].toFixed(2));
+  });
+
+  document.getElementById("resultadoComissao").textContent = JSON.stringify(totais, null, 4);
 }
 
 

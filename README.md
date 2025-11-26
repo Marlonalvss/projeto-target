@@ -160,6 +160,7 @@ Dentro da pasta `node-version/`:
 - CSS3
 - JavaScript ES6+
 - Node.js
+- IA - ChatGPT (Auxilio e dúvidas)
 - Jest (testes automatizados)
 
 ---
