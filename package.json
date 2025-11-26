@@ -1,0 +1,16 @@
+{
+  "name": "projeto-target",
+  "version": "1.0.0",
+  "description": "Repositório com a solução do desafio para a vaga de Desenvolvedor(a) de Sistemas Jr. — Plantão. Implementado em duas versões: versão Node.js (console) e versão Web (HTML + CSS + JS).",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}

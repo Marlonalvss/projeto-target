@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafio Target - Versão Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+    <h1>Desafio Target - Versão Web</h1>
+
+    <section>
+        <h2>Cálculo de Comissão</h2>
+        <button id="btnComissao">Calcular Comissão</button>
+        <pre id="resultadoComissao"></pre>
+    </section>
+
+    <section>
+        <h2>Movimentação de Estoque</h2>
+        <div class="estoque-form">
+            <input id="codigo" type="number" placeholder="Código do produto" />
+            <input id="quantidade" type="number" placeholder="Quantidade (+ entrada / - saída)" />
+            <input id="descricaoMov" type="text" placeholder="Descrição da movimentação" />
+            <button id="btnMovimentar">Movimentar</button>
+        </div>
+        <pre id="resultadoEstoque"></pre>
+    </section>
+
+    <section>
+        <h2>Cálculo de Juros</h2>
+        <div class="juros-form">
+            <input id="valorJuros" type="number" placeholder="Valor" />
+            <input id="vencimento" type="date" />
+            <button id="btnJuros">Calcular Juros</button>
+        </div>
+        <pre id="resultadoJuros"></pre>
+    </section>
+
+    <script src="js/dados.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
